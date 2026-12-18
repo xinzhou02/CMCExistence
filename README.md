@@ -8,11 +8,11 @@ Let $(M^{n+1}, g)$ be a smooth closed Riemannian manifold with $3 \leq n+1 \leq 
 
 The proposed construction joins the two faces of a thin layer with an increasing number of catenoidal bridges. The resulting hypersurfaces $\Sigma_j = \partial\Omega_j$, oriented by the outward unit normal $\nu_{\Omega_j}$, satisfy
 
-$$
-\operatorname{div}_{\Sigma_j}\nu_{\Omega_j} = c, \qquad
-\operatorname{Vol}_g(\Omega_j) \to 0, \qquad
-\max_{\Sigma_j} \lvert \mathrm{II} \rvert \to \infty.
-$$
+```math
+\mathrm{div}_{\Sigma_j}\,\nu_{\Omega_j} = c, \qquad
+\mathrm{Vol}_g(\Omega_j) \to 0, \qquad
+\max_{\Sigma_j} |\mathrm{II}| \to \infty.
+```
 
 As the bridges narrow, the enclosed volumes tend to zero and the maximum norm of the second fundamental form tends to infinity. This divergence forces infinitely many distinct images because the second fundamental form is bounded on each smooth closed hypersurface.
 
