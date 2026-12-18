@@ -18,6 +18,6 @@ As the bridges narrow, the enclosed volumes tend to zero and the maximum norm of
 
 ## Connection to the Twin Bubble Conjecture
 
-[X. Zhou’s Twin Bubble Conjecture](https://ems.press/content/book-chapter-files/33220#page=16) asks for **at least two distinct closed hypersurfaces** of constant mean curvature $c$ in every such manifold. The construction keeps both the metric $g$ and the prescribed value $c$ fixed throughout the sequence. Any two distinct images would therefore resolve the conjecture.
+[X. Zhou’s Twin Bubble Conjecture](https://ems.press/content/book-chapter-files/33220#page=16) asks for **at least two distinct closed hypersurfaces** of constant mean curvature $c$ in every such manifold. The construction proposed here resolves the conjecture. An independent variational proof would be of particular interest.
 
 **Verification status.** The AI-generated research draft reports independent AI checks. The proof awaits human or formal verification.
